@@ -1,0 +1,16 @@
+[package]
+name = "voicelab-dsp"
+version = "1.0.0"
+description = "VoiceLab Pro — DSP Engine crate (standalone, no Tauri dependency)"
+authors = ["VoiceLab Engineering Team"]
+edition = "2021"
+
+[lib]
+name = "voicelab_dsp"
+crate-type = ["rlib"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+
+[dev-dependencies]
+# no extra test deps needed
